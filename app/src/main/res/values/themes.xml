@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BharathiyarKavithaigal" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FF713D32</item>
+        <item name="android:navigationBarColor">#FFF3E9D5</item>
+    </style>
+</resources>

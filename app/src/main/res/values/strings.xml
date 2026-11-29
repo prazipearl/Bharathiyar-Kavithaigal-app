@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">பாரதியார் கவிதைகள்</string>
+    <string name="app_name_english">Bharathiyar Kavithaigal</string>
+    <string name="app_subtitle">தினம் ஒரு கவிதை</string>
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_browse">வகைகள்</string>
+    <string name="nav_favorites">பிடித்தவை</string>
+</resources>

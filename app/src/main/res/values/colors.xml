@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rustic_maroon">#FF713D32</color>
+    <color name="antique_gold">#FFB58A43</color>
+    <color name="burnt_saffron">#FFC47B43</color>
+    <color name="aged_parchment">#FFF3E9D5</color>
+    <color name="deep_heritage_green">#FF263B32</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
